@@ -1,0 +1,47 @@
+/* Estilo general del nav */
+nav {
+  background-color: #000; /* fondo negro estilo Star Wars */
+  padding: 10px 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.6);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Contenedor para alinear logo y menú */
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+  height: 100px;
+  width: auto;
+  border-radius: 5px;
+}
+
+/* Lista del menú */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px; /* separación entre enlaces */
+  margin: 0;
+  padding: 0;
+}
+
+/* Enlaces */
+.nav-links a {
+  text-decoration: none;
+  color: #ffe81f; /* amarillo Star Wars */
+  font-weight: bold;
+  font-size: 18px;
+  transition: color 0.3s, transform 0.3s;
+}
+
+/* Hover en enlaces */
+.nav-links a:hover {
+  color: white;
+  transform: scale(1.1);
+}
