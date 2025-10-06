@@ -45,3 +45,65 @@ nav {
   color: white;
   transform: scale(1.1);
 }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0c0c0c;
+  color: #f5f5f5;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #2c2f38; /* gris azulado más claro */
+  color: #f5f5f5;
+}
+
+/* contenedor general */
+.Peliculas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* estilo para cada caja */
+.caja {
+  background: #000000; /* gris un poco más claro que el fondo */
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.caja:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+}
+
+/* títulos */
+.caja h1,
+.caja h2 {
+  margin-top: 0;
+  color: #fffef8; /* dorado estilo Star Wars */
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+/* párrafos */
+.caja p {
+  line-height: 1.5;
+  font-size: 1rem;
+  color: #e0e0e0;
+  text-align: justify;
+}
+
+/* imágenes */
+.caja img {
+  display: block;
+  width: 80%;         
+  max-height: 250px;  
+  object-fit: contain; 
+  border-radius: 8px;
+  margin: 15px auto;   
+}
