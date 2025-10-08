@@ -90,3 +90,16 @@ nav {
   border-radius: 8px;
   margin: 15px auto;   
 }
+.caja ul {
+  margin: 10px 0 0 20px;  /* separación */
+  padding: 0;
+  list-style: disc;       /* viñetas clásicas */
+  color: #ffffff;         /* texto blanco */
+}
+
+.caja ul li {
+  margin-bottom: 6px;     /* espacio entre items */
+  color: #ffffff;         /* texto blanco */
+  font-size: 1rem;
+  line-height: 1.4;
+}
