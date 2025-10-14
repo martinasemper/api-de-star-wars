@@ -16,7 +16,7 @@
           let encontrado = null;
 
           for (let i = 0; i < personajes.length; i++) {
-            if (personajes[i].name === texto) { // búsqueda exacta, sin toLowerCase
+            if (personajes[i].name === texto) {
               encontrado = personajes[i];
               break;
             }
