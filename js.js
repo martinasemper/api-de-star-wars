@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
   function buscarPersonaje() {
       let input = document.querySelector("#nombre");
       let resultado = document.querySelector("#resultado");
@@ -84,7 +84,7 @@
           }
         });
     }
-=======
+
 fetch("https://www.swapi.tech/api/people")
   .then(res => res.json())
   .then(data => {
@@ -99,4 +99,4 @@ fetch("https://www.swapi.tech/api/people")
         });
     });
   });
->>>>>>> 121e8be9750a1d8fe65c27caa6fa28fe72a65501
+

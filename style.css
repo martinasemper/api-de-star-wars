@@ -1,4 +1,4 @@
-
+/* ---------------------- BODY ---------------------- */
 body {
   font-family: Arial, sans-serif;
   background-color: #0b0b0b;
@@ -8,7 +8,7 @@ body {
   text-align: center;
 }
 
-
+/* ---------------------- NAVBAR HORIZONTAL ---------------------- */
 nav {
   background-color: #111;
   padding: 10px 20px;
@@ -33,7 +33,7 @@ nav .nav-links li {
 }
 
 nav .nav-links a {
-  color: #ffffff;
+  color: #feda4a;
   text-decoration: none;
   font-weight: bold;
   padding: 5px 10px;
@@ -46,6 +46,7 @@ nav .nav-links a:hover {
   border-radius: 5px;
 }
 
+/* ---------------------- CAJAS ---------------------- */
 .caja {
   background-color: #1c1c1c;
   margin: 20px auto;
@@ -56,7 +57,7 @@ nav .nav-links a:hover {
 }
 
 .caja h1, .caja h2 {
-  color: #fffefb;
+  color: #feda4a;
   margin-bottom: 10px;
 }
 
@@ -71,7 +72,7 @@ nav .nav-links a:hover {
   margin: 10px 0;
 }
 
-
+/* ---------------------- INPUT Y BOTÓN ---------------------- */
 input[type="text"] {
   padding: 8px;
   width: 200px;
@@ -84,17 +85,17 @@ button {
   padding: 8px 12px;
   border-radius: 5px;
   border: none;
-  background-color: #e9e9e9;
+  background-color: #feda4a;
   color: #000;
   font-weight: bold;
   cursor: pointer;
 }
 
 button:hover {
-  background-color: #e2e1dd;
+  background-color: #d4b400;
 }
 
-
+/* ---------------------- RESULTADOS ---------------------- */
 #resultado {
   margin-top: 20px;
 }
@@ -111,5 +112,4 @@ button:hover {
   max-width: 100%;
   border-radius: 5px;
 }
-
 
