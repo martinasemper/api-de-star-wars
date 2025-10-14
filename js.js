@@ -1,4 +1,3 @@
-
   function buscarPersonaje() {
       let input = document.querySelector("#nombre");
       let resultado = document.querySelector("#resultado");
@@ -17,7 +16,7 @@
           let encontrado = null;
 
           for (let i = 0; i < personajes.length; i++) {
-            if (personajes[i].name === texto) {
+            if (personajes[i].name === texto) { // búsqueda exacta, sin toLowerCase
               encontrado = personajes[i];
               break;
             }
@@ -29,12 +28,14 @@
               .then(data => {
                 let info = data.result.properties;
                 resultado.innerHTML = `
-                  <h2>${info.name}</h2>
-                  <p>Altura: ${info.height} cm</p>
-                  <p>Peso: ${info.mass} kg</p>
-                  <p>Color de pelo: ${info.hair_color}</p>
-                  <p>Color de ojos: ${info.eye_color}</p>
-                  <p>Año de nacimiento: ${info.birth_year}</p>
+                  <div class="personaje">
+                    <h2>${info.name}</h2>
+                    <p>Altura: ${info.height} cm</p>
+                    <p>Peso: ${info.mass} kg</p>
+                    <p>Color de pelo: ${info.hair_color}</p>
+                    <p>Color de ojos: ${info.eye_color}</p>
+                    <p>Año de nacimiento: ${info.birth_year}</p>
+                  </div>
                 `;
               });
           } else {
